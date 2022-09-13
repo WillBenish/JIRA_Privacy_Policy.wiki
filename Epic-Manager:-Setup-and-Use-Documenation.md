@@ -1,8 +1,9 @@
 # Setup
 To use the "Epic Manager", install the app from the Atlassian Marketplace.  Once the app is installed, you can enable it for specific Epics by clicking the "Epic Manager" button in the top bar.
 
-# User
+# Using the app
 "Epic Manager" has 3 primary controls
+![Enable App](https://imgur.com/c32UxO0)
 
 ### Group By 
 Select an attribute in the group by drop down in order to organize the child issues according to the selected field
