@@ -3,6 +3,7 @@ To use the "Epic Manager", install the app from the Atlassian Marketplace.  Once
 
 # Using the app
 "Epic Manager" has 3 primary controls
+
 ![Enable App](https://imgur.com/c32UxO0)
 
 ### Group By 
