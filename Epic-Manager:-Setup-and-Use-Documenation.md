@@ -6,6 +6,10 @@ To use the "Epic Manager", install the app from the Atlassian Marketplace.  Once
 
 ![Enable App](https://imgur.com/c32UxO0)
 
+https://i.imgur.com/c32UxO0.jpg
+
+![Sample](https://i.imgur.com/c32UxO0.jpg)
+
 ### Group By 
 Select an attribute in the group by drop down in order to organize the child issues according to the selected field
 
