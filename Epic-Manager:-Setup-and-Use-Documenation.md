@@ -1,0 +1,14 @@
+# Setup
+To use the "Epic Manager", install the app from the Atlassian Marketplace.  Once the app is installed, you can enable it for specific Epics by clicking the "Epic Manager" button in the top bar.
+
+# User
+"Epic Manager" has 3 primary controls
+
+### Group By 
+Select an attribute in the group by drop down in order to organize the child issues according to the selected field
+
+### Sort By
+Select a field in the "Sort By" drop down to control how the child issues in the table are sorted.  
+
+### Show/Hide "Closed" Stories
+Click the toggle to switch between showing and not showing completed child issues in the ticket
